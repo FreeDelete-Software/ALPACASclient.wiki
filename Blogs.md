@@ -1,4 +1,4 @@
-# ALPACASclient Devblogs
+List of all development blogs (including planning docs)
 
 **Status Updates**
 
