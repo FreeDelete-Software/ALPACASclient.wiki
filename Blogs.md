@@ -1,9 +1,9 @@
 List of all development blogs (including planning docs)
 
-**Status Updates**
+### Status Updates
 
 * (None yet)
  
-**Milestone Planning**
+### Milestone Planning
 
 * (None yet)
