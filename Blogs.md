@@ -2,8 +2,9 @@ List of all development blogs (including planning docs)
 
 ### Status Updates
 
-* (None yet)
+* [[Status Update 01]]
  
 ### Milestone Planning
 
-* (None yet)
+* 0.1.x has no planning doc
+* 0.2.x -- [[Prototype Planning]]
